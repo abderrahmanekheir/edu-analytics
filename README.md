@@ -33,7 +33,7 @@ PYTHONPATH=src python -c "from html_report import generate_html_report; open('ra
 ## Fonctionnalités
 
 - csv-import : lecture d'un CSV en DataFrame (samrous6213 - Sara Amrous )
-- data-quality : valeurs manquantes, doublons et notes invalides (0 à 20) (Yassine-Baroudi)
+- data-quality : valeurs manquantes, doublons, notes invalides (0 à 20) et âges invalides (15 à 22) (Yassine-Baroudi)
 - averages : moyennes par étudiant et par matière, arrondies à 2 décimales (badr-abba)
 - ranking : classement des étudiants par moyenne, ex aequo gérés (RedaAgouzoul)
 - distribution-stats : moyenne, médiane, écart-type, quartiles (Simo069)
