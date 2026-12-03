@@ -45,3 +45,4 @@ PYTHONPATH=src python -c "from html_report import generate_html_report; open('ra
 Les jeux de données complets ne sont pas versionnés. Un échantillon destiné aux tests est disponible dans `data/sample/students.csv`.
 
 Le fichier CSV attendu contient au minimum les colonnes `student_id`, `course` et `grade`.
+- pass-rate : calcul du taux de réussite des étudiants (notes >= 10/20), avec arrondi à 2 décimales 
