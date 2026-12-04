@@ -1,8 +1,9 @@
 """Calcul du taux de réussite des étudiants (EduAnalytics)."""
-import pandas as pd
+import pandas as pd # type: ignore
 
 def calculate_pass_rate(df: pd.DataFrame, column: str = "grade") -> float:
-    """Calcule le pourcentage d'étudiants ayant une note >= 10/20.
+    """Cal
+    cule le pourcentage d'étudiants ayant une note >= 10/20.
 
     Les notes manquantes, non numériques ou hors de l'intervalle [0, 20] sont ignorées.
     Si aucune note valide n'est trouvée, la fonction retourne 0.0.

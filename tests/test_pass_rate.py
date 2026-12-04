@@ -1,6 +1,6 @@
 """Tests unitaires pour le calcul du taux de réussite."""
-import pandas as pd
-import pytest
+import pandas as pd # type: ignore
+import pytest # type: ignore
 
 # Ajustez l'import selon la structure de votre projet (ex: from src.pass_rate import ...)
 from pass_rate import calculate_pass_rate 
@@ -39,3 +39,17 @@ def test_missing_column():
     df = pd.DataFrame({"autre_colonne": [10, 12]})
     with pytest.raises(ValueError):
         calculate_pass_rate(df)
+
+       
+@pytest.mark.parametrize("invalid_input", [
+    [10, 12, 15],
+    "hello",
+    123,
+    None,
+    (10, 12, 15),
+    pd.Series([10, 12, 15])
+])
+def test_calculate_pass_rate_invalid_input(invalid_input):
+    """Vérifie que TypeError est levée pour une entrée invalide."""
+    with pytest.raises(TypeError):
+        calculate_pass_rate(invalid_input)
